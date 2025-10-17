@@ -1,4 +1,3 @@
-"use strict";
 
 let canv, gl;
 let canvstr;
