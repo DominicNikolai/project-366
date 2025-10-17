@@ -1,4 +1,3 @@
-
 let canv, gl;
 let canvstr;
 let animState;
